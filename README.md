@@ -110,9 +110,6 @@ Three of the moves power Zero up for 5 seconds. A new boost replaces the one bef
 | Acid Burst | Green | Half damage taken |
 | Ray Splasher | White | Spikes can't hurt him |
 
-## Known issues
-
-- **Weapon screen:** Spinning Blade and Triad Thunder don't show the whole move, and after some of the demos Zero is left standing in the air. It's only that screen. The moves work normally in the stages.
 
 ## Troubleshooting
 
