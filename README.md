@@ -19,25 +19,25 @@ Use the original game, not a Zero Project ROM or an older version of this hack. 
 
 ## 2. Apply the patch
 
-Download `MMX3_ZeroProject_FinalMixMods_v1.2.bps` from the [Releases](../../releases) page, then use one of these:
+Download `MMX3_ZeroProject_FinalMixMods_v1.3.bps` from the [Releases](../../releases) page, then use one of these:
 
 ### In your browser (easiest)
 
 1. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 2. For **ROM file**, choose your Mega Man X3 ROM. The page shows its CRC32, so you can check step 1 here.
-3. For **Patch file**, choose `MMX3_ZeroProject_FinalMixMods_v1.2.bps`.
+3. For **Patch file**, choose `MMX3_ZeroProject_FinalMixMods_v1.3.bps`.
 4. Click **Apply patch** and save the new file.
 
 ### On your computer
 
 1. Download [Flips](https://github.com/Alcaro/Flips) (Windows, Linux; Mac users can use Rom Patcher JS).
 2. Open Flips and click **Apply Patch**.
-3. Pick `MMX3_ZeroProject_FinalMixMods_v1.2.bps`, then your ROM.
+3. Pick `MMX3_ZeroProject_FinalMixMods_v1.3.bps`, then your ROM.
 4. Choose where to save the patched game.
 
-The patched game is 4 MB (4,194,304 bytes) with CRC32 `B87B4B6C`. Keep your original ROM. Patching makes a new file and doesn't change the original.
+The patched game is 4 MB (4,194,304 bytes) with CRC32 `2FBCD26C`. Keep your original ROM. Patching makes a new file and doesn't change the original.
 
-Your saves from v1.0 and v1.1 still work. If your emulator doesn't find them, rename the save file to match the new game file.
+Your saves from older versions still work. If your emulator doesn't find them, rename the save file to match the new game file.
 
 ## 3. Pick an emulator
 
@@ -83,6 +83,23 @@ For the two dash moves, hold **A** first, then press **Y** or **X**. Pressing bo
 
 After you beat a Maverick, the weapon screen shows the new technique's name and buttons, and Zero does the move.
 
+### Boss weaknesses
+
+Each Maverick takes extra damage from one of the techniques:
+
+| Technique | Boss weak to it | Damage per hit | A normal slash |
+|---|---|---|---|
+| Triad Thunder | Crush Crawfish | 7 | 5 |
+| Ray Splasher | Gravity Beetle | 8 | 6 |
+| Parasitic Bomb | Blizzard Buffalo | 6 | 4 |
+| Acid Burst | Tunnel Rhino | 6 | 4 |
+| Tornado Fang | Volt Catfish | 7 | 5 |
+| Spinning Blade | Neon Tiger | 6 | 4 |
+| Gravity Well | Blast Hornet | 6 | 4 |
+| Frost Shield | Toxic Seahorse | 7 | 5 |
+
+Gravity Beetle is also weak to Parasitic Bomb.
+
 ### Glow boosts
 
 Three of the moves power Zero up for 5 seconds. A new boost replaces the one before it.
@@ -95,7 +112,6 @@ Three of the moves power Zero up for 5 seconds. A new boost replaces the one bef
 
 ## Known issues
 
-- **Boss weaknesses:** the technique a boss is weak to does less damage than Zero's other moves: 2 or 3 per hit, where the others do 4 to 6.
 - **Weapon screen:** Spinning Blade and Triad Thunder don't show the whole move, and after some of the demos Zero is left standing in the air. It's only that screen. The moves work normally in the stages.
 
 ## Troubleshooting
