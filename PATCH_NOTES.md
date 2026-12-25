@@ -1,6 +1,36 @@
-# Mega Man X3: Zero Project + FinalMixMods 1.2
+# Mega Man X3: Zero Project + FinalMixMods 1.3
 
 What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (USA). Made compatible and improved by **@csmegamanhackfan5921**, from the saber techniques in FinalMixMods' **X3 Final Mix**. Almost all of the changes are for Zero.
+
+## Fixed in 1.3: boss weaknesses
+
+The technique a boss is weak to now does more damage than Zero's other moves. In 1.1 and 1.2 it did less (2 or 3 per hit). It does 2 more than a normal hit now, or the weapon's own damage if that's higher.
+
+| Technique | Boss weak to it | Damage per hit | A normal slash |
+|---|---|---|---|
+| Triad Thunder | Crush Crawfish | 7 | 5 |
+| Ray Splasher | Gravity Beetle | 8 | 6 |
+| Parasitic Bomb | Blizzard Buffalo | 6 | 4 |
+| Acid Burst | Tunnel Rhino | 6 | 4 |
+| Tornado Fang | Volt Catfish | 7 | 5 |
+| Spinning Blade | Neon Tiger | 6 | 4 |
+| Gravity Well | Blast Hornet | 6 | 4 |
+| Frost Shield | Toxic Seahorse | 7 | 5 |
+
+- Gravity Beetle is weak to Parasitic Bomb too.
+- Other bosses with a weakness get the same bonus. For example, Hell Crusher takes 6 from Spinning Blade, up from 2.
+- Bit, Byte and Vile still take a fixed 6 from theirs.
+
+## 1.3: tested in the emulator
+
+On snes9x: every Maverick hit with his weakness and with Zero's other moves, about 13 minutes of random buttons across the eight stages (no crash, no freeze), the Hell Crusher fight, and saving and loading.
+
+Not covered: the Doppler and Sigma stages, Bit, Byte and Vile, and the Ride Armors.
+
+## 1.3: how
+
+- `build_v1.3/MMX3_ZeroProject_FinalMixMods_v1.3.bps` goes from the original Mega Man X3 (USA) to this version in one step (CRC32 `2FBCD26C`).
+- The code is in [source/weakness_fix.asm](source/weakness_fix.asm).
 
 ## Fixed in 1.2: sub bosses
 
@@ -8,7 +38,7 @@ What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (US
 - **Hotareeca** (Toxic Seahorse's stage) no longer gets hit twice by each slash. He now takes 7.
 - **Worm Seeker** takes 8 damage from the saber, down from 30, so he takes 8 slashes instead of 3. Zero's strongest buster shot shares that damage, so it's weaker on him too.
 
-The three-hit combo still lands all three hits. The Mavericks and regular enemies are the same as in 1.1, and so are the known limits below.
+The three-hit combo still lands all three hits. The Mavericks and regular enemies are the same as in 1.1, and so are the known limits in 1.1.
 
 ## 1.2: tested in the emulator
 
@@ -25,7 +55,7 @@ Not covered by the snes9x tests: the Doppler and Sigma stages, Bit, Byte and Vil
 
 ## 1.2: how
 
-- `build_v1.2/MMX3_ZeroProject_FinalMixMods_v1.2.bps` goes from the original Mega Man X3 (USA) to this version in one step (CRC32 `B87B4B6C`).
+- One step from the original Mega Man X3 (USA), the same way as 1.3 (CRC32 `B87B4B6C`).
 - The fix goes on top of @csmegamanhackfan5921's 1.1 game. Its code is in [source/subboss_fix.asm](source/subboss_fix.asm).
 
 ## New in 1.1: move demos and Japanese names
@@ -47,7 +77,7 @@ Not covered by the snes9x tests: the Doppler and Sigma stages, Bit, Byte and Vil
 
 ## Known limits in 1.1
 
-- The technique a boss is weak to does less damage than Zero's other moves: 2 or 3 per hit, where the others do 4 to 6.
+- Fixed in 1.3: the technique a boss is weak to does less damage than Zero's other moves: 2 or 3 per hit, where the others do 4 to 6.
 - On the weapon screen, Spinning Blade doesn't spin and Triad Thunder skips the uppercut. After the demos in the air, Zero stays up there instead of landing. It's only that screen: the moves work normally in the stages.
 - Frost Shield's weapon screen also lists WATER RISER. The tests didn't find anything that it changes.
 - Triad Thunder, Ray Splasher, Acid Burst and Gravity Well only work on the ground. Frost Shield only works in the air. The 1.0 notes also listed Tornado Fang as ground only. That was a mistake: it works in the air in both versions.
