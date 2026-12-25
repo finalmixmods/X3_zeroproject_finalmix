@@ -1,6 +1,76 @@
-# Mega Man X3: Zero Project + FinalMixMods 1.0
+# Mega Man X3: Zero Project + FinalMixMods 1.2
 
 What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (USA). Made compatible and improved by **@csmegamanhackfan5921**, from the saber techniques in FinalMixMods' **X3 Final Mix**. Almost all of the changes are for Zero.
+
+## Fixed in 1.2: sub bosses
+
+- **Hell Crusher** (Tunnel Rhino's stage) no longer dies in one slash. The saber was hitting him again on every frame of the swing. He now takes 8 slashes.
+- **Hotareeca** (Toxic Seahorse's stage) no longer gets hit twice by each slash. He now takes 7.
+- **Worm Seeker** takes 8 damage from the saber, down from 30, so he takes 8 slashes instead of 3. Zero's strongest buster shot shares that damage, so it's weaker on him too.
+
+The three-hit combo still lands all three hits. The Mavericks and regular enemies are the same as in 1.1, and so are the known limits below.
+
+## 1.2: tested in the emulator
+
+On snes9x:
+
+- Single slashes and moves on Hell Crusher, Hotareeca, Worm Seeker and Shurikein in their stages, and beating each one from full health.
+- Hits on all eight Mavericks: the same damage as in 1.1.
+- Starting the game from power-on, and about 20 minutes of random buttons across the eight stages: no crash, no freeze.
+- Saving to a file, then loading it after a restart.
+
+FinalMixMods also played this version by hand.
+
+Not covered by the snes9x tests: the Doppler and Sigma stages, Bit, Byte and Vile, and the Ride Armors.
+
+## 1.2: how
+
+- `build_v1.2/MMX3_ZeroProject_FinalMixMods_v1.2.bps` goes from the original Mega Man X3 (USA) to this version in one step (CRC32 `B87B4B6C`).
+- The fix goes on top of @csmegamanhackfan5921's 1.1 game. Its code is in [source/subboss_fix.asm](source/subboss_fix.asm).
+
+## New in 1.1: move demos and Japanese names
+
+- **Move demos:** beat a Maverick, and on the weapon screen Zero does his new technique twice. Before, he only did a plain slash there.
+- **Buttons on the weapon screen:** it now lists the technique's buttons, whether it works on the ground or in the air, and its glow boost if it has one (ATK UP, DEF UP or SPIKE GUARD).
+- **Japanese names:** the weapon screen and the weapon menu now use each technique's Japanese name. The [README](README.md) has the full list. The menu no longer shows the buttons.
+
+## Changed in 1.1: damage
+
+- **Zero's saber does Zero Project's full damage again.** 1.0 had cut it to about a third. A normal hit on a Maverick now does 4 to 6, up from 2.
+- **His strongest buster shot** is back to Zero Project's damage too.
+- **Against bosses,** the air slash and the third hit of the combo do 1 extra damage (2 in 1.0).
+- **Boss weaknesses:** a technique that a boss is weak to now does that weapon's own damage instead of a fixed 6. See the known limits below.
+
+## Fixed in 1.1
+
+- Zero's red armor no longer turns black when he slashes while glowing.
+
+## Known limits in 1.1
+
+- The technique a boss is weak to does less damage than Zero's other moves: 2 or 3 per hit, where the others do 4 to 6.
+- On the weapon screen, Spinning Blade doesn't spin and Triad Thunder skips the uppercut. After the demos in the air, Zero stays up there instead of landing. It's only that screen: the moves work normally in the stages.
+- Frost Shield's weapon screen also lists WATER RISER. The tests didn't find anything that it changes.
+- Triad Thunder, Ray Splasher, Acid Burst and Gravity Well only work on the ground. Frost Shield only works in the air. The 1.0 notes also listed Tornado Fang as ground only. That was a mistake: it works in the air in both versions.
+
+## 1.1: tested in the emulator
+
+On snes9x:
+
+- The weapon screen after each of the eight Mavericks.
+- Every technique, the buster switch and its charge, the X and Zero swap, and the pause menu.
+- Starting all eight Maverick stages from power-on, and about 40 minutes of random buttons across them: no crash, no freeze, and Zero never got stuck.
+- The three glow boosts: how much each one does, and that it lasts 5 seconds.
+- The armor color: 40 slashes while glowing, and it never turned black. In 1.0, 13 of the same 40 did.
+- Saving to a file, then loading it after a restart. Saves from 1.0 load too.
+
+@csmegamanhackfan5921 tests the game by hand in BizHawk.
+
+Not covered by the snes9x tests: the Doppler and Sigma stages, Bit, Byte and Vile, and the Ride Armors. Not tested on real hardware.
+
+## 1.1: how
+
+- One step from the original Mega Man X3 (USA), the same way as 1.2. It makes the same game as @csmegamanhackfan5921's own patch, which goes on top of Zero Project v4.8 (CRC32 `1144B1DA`).
+- His technical notes are in [source/PORT_NOTES.md](source/PORT_NOTES.md).
 
 ## New in 1.0: Zero's saber techniques
 
@@ -9,7 +79,7 @@ What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (US
 - **Bosses take extra damage** from the technique they're weak to.
 - **Volt Catfish:** the Tornado Fang technique knocks him out of his electric attack, as the weapon does.
 - **Crush Crawfish's stage:** the breakable platform also breaks to Parasitic Bomb, Gravity Well and Frost Shield.
-- The weapon screen shows the buttons for each technique.
+- The weapon menu shows the buttons for each technique.
 
 ## New in 1.0: what's different from X3 Final Mix
 
@@ -49,7 +119,7 @@ What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (US
 ## Known limits in 1.0
 
 - Slashing while Zero is glowing can turn his red armor black. Only the color changes. It goes back with his next slash after the glow ends, or when you swap characters.
-- Triad Thunder, Ray Splasher, Acid Burst, Tornado Fang and Gravity Well only work on the ground. Frost Shield only works in the air.
+- Triad Thunder, Ray Splasher, Acid Burst and Gravity Well only work on the ground. Frost Shield only works in the air.
 
 ## 1.0: tested in the emulator
 
@@ -67,5 +137,4 @@ Not covered by the snes9x tests: the Doppler and Sigma stages, Bit, Byte and Vil
 
 ## 1.0: how
 
-- `build_v1.0/MMX3_ZeroProject_FinalMixMods_v1.0.bps` goes from the original Mega Man X3 (USA) to this version in one step. It makes the same game as @csmegamanhackfan5921's own patch, which goes on top of Zero Project v4.8 (CRC32 `7A30CBE9`).
-- His technical notes are in [source/PORT_NOTES.md](source/PORT_NOTES.md).
+- One step from the original Mega Man X3 (USA), the same way as 1.1. The 1.0 game has CRC32 `7A30CBE9`.
