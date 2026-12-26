@@ -1,6 +1,30 @@
-# Mega Man X3: Zero Project + FinalMixMods 1.3
+# Mega Man X3: Zero Project + FinalMixMods 1.4
 
 What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (USA). Made compatible and improved by **@csmegamanhackfan5921**, from the saber techniques in FinalMixMods' **X3 Final Mix**. Almost all of the changes are for Zero.
+
+## Fixed in 1.4: broken slash pictures
+
+- **Slashes no longer break into pieces.** When a slash hit something right as it started, the game made extra slashes on top of it, up to nine at once, and the picture broke up for a few frames. Spinning Blade and Parasitic Bomb did this the most. Now there is only one slash at a time.
+- **Moves play all the way through when they hit a boss.** Acid Burst keeps spinning, Gravity Well's blade goes down with Zero, and Tornado Fang's blade stays in front of him. Before, the slash froze when it hit.
+- **The plain slash** broke up the same way when Tunnel Rhino's drills blocked it. That's fixed too.
+
+Damage per hit is the same as in 1.3. You may notice one difference on Tunnel Rhino: a slash that his drills block now stays blocked. Before, one of the extra slashes could get through.
+
+## 1.4: tested in the emulator
+
+On snes9x, with the same button presses in 1.3 and 1.4:
+
+- 2,887 enemies destroyed with the techniques, and no broken slash after any of them. In 1.3 it was 522 of 2,943.
+- About 7,000 attacks on the Mavericks, the sub bosses and enemies from all eight stages: the same damage per hit.
+- Hell Crusher, Hotareeca and Worm Seeker take as many slashes as before (8, 7 and 8).
+- X plays exactly the same, with and without the Z-Saber.
+- The weapon screens, saving and loading, starting from power-on, and about 40 minutes of random buttons across the eight stages: no crash, no freeze.
+
+Not covered: the Doppler and Sigma stages, Bit, Byte and Vile, and the Ride Armors. Not tested on real hardware.
+
+## 1.4: how
+
+- `build_v1.4/MMX3_ZeroProject_FinalMixMods_v1.4.bps` goes from the original Mega Man X3 (USA) to this version in one step (CRC32 `6E60EC7F`).
 
 ## Fixed in 1.3: boss weaknesses
 
@@ -29,8 +53,7 @@ Not covered: the Doppler and Sigma stages, Bit, Byte and Vile, and the Ride Armo
 
 ## 1.3: how
 
-- `build_v1.3/MMX3_ZeroProject_FinalMixMods_v1.3.bps` goes from the original Mega Man X3 (USA) to this version in one step (CRC32 `2FBCD26C`).
-- The code is in [source/weakness_fix.asm](source/weakness_fix.asm).
+- One step from the original Mega Man X3 (USA), the same way as 1.4 (CRC32 `2FBCD26C`).
 
 ## Fixed in 1.2: sub bosses
 
@@ -56,7 +79,6 @@ Not covered by the snes9x tests: the Doppler and Sigma stages, Bit, Byte and Vil
 ## 1.2: how
 
 - One step from the original Mega Man X3 (USA), the same way as 1.3 (CRC32 `B87B4B6C`).
-- The fix goes on top of @csmegamanhackfan5921's 1.1 game. Its code is in [source/subboss_fix.asm](source/subboss_fix.asm).
 
 ## New in 1.1: move demos and Japanese names
 
