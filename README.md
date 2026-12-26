@@ -19,23 +19,23 @@ Use the original game, not a Zero Project ROM or an older version of this hack. 
 
 ## 2. Apply the patch
 
-Download `MMX3_ZeroProject_FinalMixMods_v1.3.bps` from the [Releases](../../releases) page, then use one of these:
+Download `MMX3_ZeroProject_FinalMixMods_v1.4.bps` from the [Releases](../../releases) page, then use one of these:
 
 ### In your browser (easiest)
 
 1. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 2. For **ROM file**, choose your Mega Man X3 ROM. The page shows its CRC32, so you can check step 1 here.
-3. For **Patch file**, choose `MMX3_ZeroProject_FinalMixMods_v1.3.bps`.
+3. For **Patch file**, choose `MMX3_ZeroProject_FinalMixMods_v1.4.bps`.
 4. Click **Apply patch** and save the new file.
 
 ### On your computer
 
 1. Download [Flips](https://github.com/Alcaro/Flips) (Windows, Linux; Mac users can use Rom Patcher JS).
 2. Open Flips and click **Apply Patch**.
-3. Pick `MMX3_ZeroProject_FinalMixMods_v1.3.bps`, then your ROM.
+3. Pick `MMX3_ZeroProject_FinalMixMods_v1.4.bps`, then your ROM.
 4. Choose where to save the patched game.
 
-The patched game is 4 MB (4,194,304 bytes) with CRC32 `2FBCD26C`. Keep your original ROM. Patching makes a new file and doesn't change the original.
+The patched game is 4 MB (4,194,304 bytes) with CRC32 `6E60EC7F`. Keep your original ROM. Patching makes a new file and doesn't change the original.
 
 Your saves from older versions still work. If your emulator doesn't find them, rename the save file to match the new game file.
 
