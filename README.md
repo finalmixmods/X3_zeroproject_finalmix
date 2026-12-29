@@ -1,6 +1,6 @@
 # Mega Man X3: Zero Project + FinalMixMods
 
-Zero's eight saber techniques from [X3 Final Mix](https://github.com/finalmixmods/X3_finalmix), now in justin3009's [Zero Project v4.8](https://github.com/justin3009/MMX3-ZeroProject).
+Zero's eight saber techniques from [X3 Final Mix](https://github.com/finalmixmods/X3_finalmix), now in justin3009's [Zero Project v4.8](https://github.com/justin3009/MMX3-ZeroProject). The newest version, 1.6, is mostly fixes: the hidden lab, the item map, the weapon screen, and a crash with the Ride Armors. What changed in each version is in [PATCH_NOTES.md](PATCH_NOTES.md).
 
 **Made compatible and improved by [@csmegamanhackfan5921](https://www.youtube.com/@csmegamanhackfan5921).**
 
@@ -19,23 +19,23 @@ Use the original game, not a Zero Project ROM or an older version of this hack. 
 
 ## 2. Apply the patch
 
-Download `MMX3_ZeroProject_FinalMixMods_v1.4.bps` from the [Releases](../../releases) page, then use one of these:
+Download `MMX3_ZeroProject_FinalMixMods_v1.6.bps` from the [Releases](../../releases) page, then use one of these:
 
 ### In your browser (easiest)
 
 1. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 2. For **ROM file**, choose your Mega Man X3 ROM. The page shows its CRC32, so you can check step 1 here.
-3. For **Patch file**, choose `MMX3_ZeroProject_FinalMixMods_v1.4.bps`.
+3. For **Patch file**, choose `MMX3_ZeroProject_FinalMixMods_v1.6.bps`.
 4. Click **Apply patch** and save the new file.
 
 ### On your computer
 
 1. Download [Flips](https://github.com/Alcaro/Flips) (Windows, Linux; Mac users can use Rom Patcher JS).
 2. Open Flips and click **Apply Patch**.
-3. Pick `MMX3_ZeroProject_FinalMixMods_v1.4.bps`, then your ROM.
+3. Pick `MMX3_ZeroProject_FinalMixMods_v1.6.bps`, then your ROM.
 4. Choose where to save the patched game.
 
-The patched game is 4 MB (4,194,304 bytes) with CRC32 `6E60EC7F`. Keep your original ROM. Patching makes a new file and doesn't change the original.
+The patched game is 4 MB (4,194,304 bytes) with CRC32 `37E73971`. Keep your original ROM. Patching makes a new file and doesn't change the original.
 
 Your saves from older versions still work. If your emulator doesn't find them, rename the save file to match the new game file.
 
@@ -61,6 +61,10 @@ These are the default buttons: **B** jumps, **A** dashes, **Y** attacks.
 | Zero's saber combo | **Y, Y, Y** on the ground. **Y** in the air is an air slash |
 | Zero's saber techniques | See step 5 |
 | Zero's saber or buster | **R** switches. In buster mode **Y** fires and charges the buster, and the techniques on **X** still work |
+| Zero's Maverick weapons | In buster mode, pick one with **L** or in the pause menu, and fire it with **Y**. They use weapon energy |
+| X's weapons | **L** and **R** change weapons. With the helmet, use **R**, or **L** while you're moving |
+| X's item map | With the helmet, stand still and press **L**. **Y** closes it. It works in the eight Maverick stages |
+| X's chips | In the pause menu, press **Down** on EXIT, pick a chip with **Left** and **Right**, and press **Y**. Not in boss rooms |
 | Save | The save screen comes up after you beat a stage (20 files, no passwords) |
 | Load | **Load Game** on the title screen |
 
@@ -81,11 +85,11 @@ Get a Maverick's weapon to unlock its technique. Techniques use no weapon energy
 
 For the two dash moves, hold **A** first, then press **Y** or **X**. Pressing both at the same time gives you a different move.
 
-After you beat a Maverick, the weapon screen shows the new technique's name and buttons, and Zero does the move.
+After you beat a Maverick, the weapon screen shows the new technique's name and buttons, and Zero does the move. The pause menu lists the buttons too.
 
 ### Boss weaknesses
 
-Each Maverick takes extra damage from one of the techniques:
+A technique does its weapon's own damage, often just 1 per hit on a Maverick. But each Maverick is weak to one of them, and that one does more than a normal slash:
 
 | Technique | Boss weak to it | Damage per hit | A normal slash |
 |---|---|---|---|
@@ -98,7 +102,7 @@ Each Maverick takes extra damage from one of the techniques:
 | Gravity Well | Blast Hornet | 6 | 4 |
 | Frost Shield | Toxic Seahorse | 7 | 5 |
 
-Gravity Beetle is also weak to Parasitic Bomb.
+Gravity Beetle is also weak to Parasitic Bomb. If a weapon can't hurt a Maverick at all, its technique does a normal slash's damage.
 
 ### Glow boosts
 
@@ -110,6 +114,9 @@ Three of the moves power Zero up for 5 seconds. A new boost replaces the one bef
 | Acid Burst | Green | Half damage taken |
 | Ray Splasher | White | Spikes can't hurt him |
 
+## 6. Dr. Cain's hidden lab
+
+In the intro stage, right after the fight with Mac, there's a tall shaft with a small HQ sign on the right wall. Shoot or slash the wall there, then hold **Right** to go in. Mosquitus is waiting inside. If you beat him, X gets the Z-Saber and Zero gets a better buster, right from the start of the game.
 
 ## Troubleshooting
 
@@ -122,6 +129,8 @@ Three of the moves power Zero up for 5 seconds. A new boost replaces the one bef
 - **Made compatible and improved by:** [@csmegamanhackfan5921](https://www.youtube.com/@csmegamanhackfan5921)
 - **Saber techniques:** FinalMixMods ([X3 Final Mix](https://github.com/finalmixmods/X3_finalmix))
 - **Zero Project v4.8:** [justin3009](https://github.com/justin3009/MMX3-ZeroProject)
+- **Item map, chip menu, X's walking shots, the double jump spin, and most of the changes in 1.6:** Project Xtreme (Saber Project 1.0.5 and 1.0.6) by syketohn and team, ported by @csmegamanhackfan5921
+- **Hidden lab:** from FinalMixMods' X3 Final Mix v0.34. The Mosquitus fight and the rewards are by @csmegamanhackfan5921
 - **Three-hit combo and air slash:** Saber Project 1.0.1 (syketohn, WATTPADWARROIR, kensuyjin33; sprites by Patrick2002)
 - **Technique sprites:** hansungkee, kensuyjin33
 
