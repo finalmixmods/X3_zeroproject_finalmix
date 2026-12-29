@@ -1,6 +1,125 @@
-# Mega Man X3: Zero Project + FinalMixMods 1.4
+# Mega Man X3: Zero Project + FinalMixMods 1.6
 
-What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (USA). Made compatible and improved by **@csmegamanhackfan5921**, from the saber techniques in FinalMixMods' **X3 Final Mix**. Almost all of the changes are for Zero.
+What this version adds to justin3009's **Zero Project v4.8** for Mega Man X3 (USA). Made compatible and improved by **@csmegamanhackfan5921**, from the saber techniques in FinalMixMods' **X3 Final Mix**.
+
+## Fixed in 1.6
+
+By FinalMixMods:
+
+- **Hidden lab, after losing:** when you went back in, the background was scrambled and Mosquitus looked broken. Both are fixed.
+- **Hidden lab, X's colors:** after Dr. Cain's gift, X's saber was blue and his charged shot was green. He keeps his own colors now.
+- **Item map:** items are gold stars, like the list under the map says. They were red squares, the same as the boss.
+- **Weapon screen:** Zero shows every new move in full and lands again. Before, moves that go up or down were cut short, and he was left hanging in the air.
+
+By @csmegamanhackfan5921, most of them from Project Xtreme 1.0.6:
+
+- **Ride Armors:** the game could crash when one fell into a pit.
+- **Tunnel Rhino:** his charge no longer drags Zero up into the air when it hurts him.
+- **Blizzard Buffalo** no longer turns around and rams the wall when you jump at him.
+- **Zero's health bar** stays red after a boss explodes. It turned blue.
+- **Weapon screen:** Frost Shield shows the right move (it showed Gravity Well), and Zero is black there when he wears the Black Armor.
+
+## Changed in 1.6
+
+By @csmegamanhackfan5921, from Project Xtreme 1.0.6:
+
+- **Tornado Fang:** Zero can't be hurt during the whole dash again. In 1.5 it was only the first 8 frames.
+- **Zero's health** is the same as X's now. He starts with 16 instead of 20, and New Game+ starts with 32 instead of 36. Heart Tanks add 2, as before.
+- **X's weapons** only use half the energy while the Helmet Chip is on. The helmet alone used to be enough.
+- **Chips** can't be changed in boss and sub boss rooms.
+
+## Credits we missed in 1.5
+
+@csmegamanhackfan5921's new notes say where some of the 1.5 features come from:
+
+- The item map, the chip menu, X's walking shots and the double jump spin are from **Project Xtreme (Saber Project 1.0.5) by syketohn and team**. He ported them.
+- The hidden lab started in FinalMixMods' X3 Final Mix v0.34. The Mosquitus fight and the rewards are his.
+
+## 1.6: tested in the emulator
+
+On snes9x:
+
+- The lab as X and as Zero: 30 visits, the first time, after losing, and after leaving and coming back. The background and Mosquitus were right every time.
+- A walk from the Mac fight into the lab without losing a life: the same pictures as before, frame by frame.
+- All eight weapon screens, with and without the Black Armor.
+- The item map in all eight stages, and the chips in the stages and in boss rooms.
+- Beating all eight Mavericks as Zero: the health bar stays red.
+- Every technique on all eight Mavericks: the same damage per hit as in 1.5.
+- Hell Crusher, Hotareeca and Worm Seeker: 8 slashes each.
+- All four Ride Armors, as X and as Zero: calling them, getting in and out, and about 27 minutes of random buttons.
+- Starting from power-on, starting all eight stages, and loading a save from 1.5.
+- About five and a half hours of random buttons in the stages, the intro, the lab and the Maverick fights: no crash, no freeze, and never more than one slash at once.
+
+Not covered: the Doppler and Sigma stages, and the fights with Bit, Byte and Vile. The crash with the Ride Armor and Tunnel Rhino's charge were tested by @csmegamanhackfan5921, not by us. Not tested on real hardware.
+
+## 1.6: how
+
+- `build_v1.6/MMX3_ZeroProject_FinalMixMods_v1.6.bps` goes from the original Mega Man X3 (USA) to this version in one step (CRC32 `37E73971`).
+- It's @csmegamanhackfan5921's version from 29 December (CRC32 `DC1922F9`) with four fix files on top. They're in [source](source/README.md).
+
+## New in 1.5: Dr. Cain's hidden lab
+
+Everything under "New in 1.5" and "Changed in 1.5" was put together by @csmegamanhackfan5921.
+
+- **Where:** in the intro stage, right after the fight with Mac. The next room is a tall shaft with a small HQ sign on the right wall. Shoot or slash the wall there, then hold **Right** to go in.
+- **The fight:** Mosquitus is after Dr. Cain. He has 32 health. If you lose, you start again in the shaft.
+- **The reward:** X gets the Z-Saber, which normally comes much later, in the Doppler stages. Zero's buster gets better too: the second shot of a full charge turns into four spinning shots. You get both, whoever you play as.
+- After the fight, your health slowly refills in the lab. Hold **Left** to leave. You can come back, and there's no second fight.
+
+## New in 1.5: for X
+
+- **Item map at any time.** With the helmet, stand still and press **L**. It shows where you are, items, bosses, sub bosses and Ride Armors. NIGHTMARE is the Bit or Byte room and UNKNOWN is the way to Vile, while they can still show up. **Y** closes it. The map no longer opens by itself when a stage starts.
+- With the helmet, **L** only changes weapons while X is moving or in the air. **R** always does.
+- **Chips in the pause menu.** Press **Down** on EXIT, pick a chip you own with **Left** and **Right**, and press **Y** to switch to it. With the golden armor, you can turn each of the four on or off. HYPER C. is in the weapon list only while its chip is on.
+- **X keeps walking while he fires his charged shots.** Before, he stopped.
+
+## New in 1.5: for Zero
+
+- **A spin for the double jump.**
+- **Maverick weapons in buster mode.** Switch to the buster with **R**, pick a weapon with **L** or in the pause menu, and fire it with **Y**. They use weapon energy, and he can't charge them.
+- **Buttons in the pause menu.** In saber mode, each technique's buttons are listed under its name. In buster mode, the menu lists the weapons and their energy.
+- **Opening scene:** if you start as Zero, there are more explosions where X shoots the helicopter.
+
+## Changed in 1.5
+
+- **Techniques do their weapon's own damage now,** to enemies and bosses. On a Maverick that's often just 1 per hit, where a normal slash does 4 to 6. If the weapon can't hurt him at all, the technique does a normal slash's damage. Tougher enemies can survive a technique too.
+- **A boss's weakness still does the most damage,** the same 6 to 8 per hit as in 1.3 (see the table there).
+- The air slash and the third hit of the combo no longer do 1 extra damage to bosses. Because of that, Hotareeca takes 8 slashes now, up from 7.
+- **Tornado Fang:** Zero can't be hurt in the first 8 frames of the dash. Before, it was the whole dash.
+- The ice spike from Frost Shield does 3 damage to Toxic Seahorse and Bit, down from 6.
+- The safety check that frees Zero from stuck invincibility no longer cuts in while he's hurt or dying.
+
+## Fixed in 1.5
+
+By FinalMixMods:
+
+- **Pick-ups:** Zero no longer falls to pieces when he picks up health or energy during a normal slash. That happened in every version since 1.0.
+- **Double jump:** on snes9x, Zero nearly disappeared during the new spin, and its start flickered.
+- **Frost Shield:** its shot looked garbled when you changed weapons and came back to it, for X and for Zero.
+- **Bit and Byte:** the game picks one of them for each stage again. In the new version it stayed with the same one unless you opened the item map, and after beating him you didn't see the other until seven Mavericks were beaten.
+- The fixes from 1.2, 1.3 and 1.4 are all in: sub bosses, boss weaknesses and broken slashes.
+
+## 1.5: tested in the emulator
+
+On snes9x:
+
+- The lab as X and as Zero: the fight, the reward, leaving and coming back, then the intro boss, the save screen and the pause menu in the next stage. As Zero, also the way there from a new game.
+- The item map in all eight stages, and the chips, with and without the golden armor.
+- All eight weapons as Zero, and all his techniques in saber and buster mode.
+- Every technique on all eight Mavericks: the damage per hit.
+- Hell Crusher, Hotareeca and Worm Seeker: 8 slashes each.
+- About 5,300 attacks on Mavericks and enemies: never more than one slash at once.
+- Pick-ups during every kind of move.
+- The weapon screens: the same pictures as in 1.4.
+- Starting from power-on, starting all eight stages, saving and loading. A save from 1.4 loads too.
+- About four and a half hours of random buttons in the eight stages, the intro and the lab: no crash, no freeze.
+
+Not covered: the Doppler and Sigma stages, the fights with Bit, Byte and Vile, and the Ride Armors. Not tested on real hardware.
+
+## 1.5: how
+
+- One step from the original Mega Man X3 (USA), the same way as 1.6 (CRC32 `B022D66E`).
+- It's @csmegamanhackfan5921's "New Lab" version (CRC32 `A073B463`) with our fixes on top. In [source/newlab_fix.asm](source/newlab_fix.asm), 1 to 5 are from 1.5.
 
 ## Fixed in 1.4: broken slash pictures
 
@@ -24,7 +143,8 @@ Not covered: the Doppler and Sigma stages, Bit, Byte and Vile, and the Ride Armo
 
 ## 1.4: how
 
-- `build_v1.4/MMX3_ZeroProject_FinalMixMods_v1.4.bps` goes from the original Mega Man X3 (USA) to this version in one step (CRC32 `6E60EC7F`).
+- One step from the original Mega Man X3 (USA), the same way as 1.5 (CRC32 `6E60EC7F`).
+- The code is in [source/slash_fix.asm](source/slash_fix.asm).
 
 ## Fixed in 1.3: boss weaknesses
 
@@ -54,6 +174,7 @@ Not covered: the Doppler and Sigma stages, Bit, Byte and Vile, and the Ride Armo
 ## 1.3: how
 
 - One step from the original Mega Man X3 (USA), the same way as 1.4 (CRC32 `2FBCD26C`).
+- The code is in [source/weakness_fix.asm](source/weakness_fix.asm).
 
 ## Fixed in 1.2: sub bosses
 
@@ -79,6 +200,7 @@ Not covered by the snes9x tests: the Doppler and Sigma stages, Bit, Byte and Vil
 ## 1.2: how
 
 - One step from the original Mega Man X3 (USA), the same way as 1.3 (CRC32 `B87B4B6C`).
+- The fix goes on top of @csmegamanhackfan5921's 1.1 game. Its code is in [source/subboss_fix.asm](source/subboss_fix.asm).
 
 ## New in 1.1: move demos and Japanese names
 
